@@ -11,38 +11,36 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-    strategy:
-      matrix:
-        node-version: [20.x]
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: ${{ matrix.node-version }}
+          node-version: 20
           cache: npm
 
-      - name: Installing Packages 🥁
+      - name: Install dependencies
         run: npm ci
 
-      - name: Building 🧱
+      - name: Build
         run: npm run build
         env:
+          NODE_OPTIONS: --openssl-legacy-provider
           NEXT_PUBLIC_TRACKING_ID: UA-182113713-1
           NEXT_PUBLIC_SERVICE_ID: service_qt4ryip
           NEXT_PUBLIC_TEMPLATE_ID: template_2ni69n8
           NEXT_PUBLIC_USER_ID: user_Do31sKneP4eYfn5n1nLTD
 
-      - name: Exporting Bundle Files 🎪
+      - name: Export
         run: npm run export
+        env:
+          NODE_OPTIONS: --openssl-legacy-provider
 
       - name: Create nojekyll
         run: touch ./out/.nojekyll
 
-      - name: Deploy to Github-Pages 🚀
+      - name: Deploy to GitHub Pages
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
