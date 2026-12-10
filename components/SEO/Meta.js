@@ -10,7 +10,7 @@ export default function Meta() {
             <meta name="title" content="Vikash Kumar Kisku Portfolio - Computer Engineering Student" />
             <meta name="description"
                 content="Vikash Kumar Kisku's (vkisku) Personal Portfolio Website. Made with Ubuntu 20.4 (Linux) theme by Next.js and Tailwind CSS." />
-            <meta name="author" content="Vivek Patel (vivek9patel)" />
+            <meta name="author" content="Vivek Patel (vkisku)" />
             <meta name="keywords"
                 content="vkisku, vkisku's portfolio, vkisku linux, ubuntu portfolio, vkisku patel protfolio,vkisku patel computer, vkisku patel, vkisku ubuntu, vkisku patel ubuntu portfolio" />
             <meta name="robots" content="index, follow" />
@@ -30,7 +30,7 @@ export default function Meta() {
             <meta name="twitter:card" content="summary" />
             <meta name="twitter:title" content="Vikash Kumar Kisku Portfolio - Computer Engineering Student" />
             <meta name="twitter:description"
-                content="Vikash Kumar Kisku's (vivek9patel) Personal Portfolio Website. Made with Ubuntu 20.4 (Linux) theme by Next.js and Tailwind CSS." />
+                content="Vikash Kumar Kisku's (vkisku) Personal Portfolio Website. Made with Ubuntu 20.4 (Linux) theme by Next.js and Tailwind CSS." />
             <meta name="twitter:site" content="vkisku" />
             <meta name="twitter:creator" content="vkisku" />
             <meta name="twitter:image:src" content="images/logos/logo_1024.png" />
